@@ -1,5 +1,6 @@
 [site]
 title = "Seia"
+logo = "https://celestia.world/logos/seia.webp"
 description = "Universal search engine abstraction — multi-backend web search through official APIs and lightweight HTML scraping"
 
 cname = "seia.docs.celestia.world"
