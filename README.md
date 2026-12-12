@@ -2,7 +2,7 @@
 
 <h1 align="center">Seia</h1>
 
-<p align="center"><strong>Multi-engine web search</strong></p>
+<p align="center"><strong>One query, many search engines</strong></p>
 
 <div align="center">
 
@@ -28,13 +28,11 @@
 
 </div>
 
-## Introduction
-
 seia is a multi-engine web search library and CLI. It provides a unified
 interface to query diverse search backends. Engines that do not require
 authentication work out of the box with zero configuration.
 
-## Quick Start
+## Quick start
 
 ### CLI
 
@@ -192,25 +190,26 @@ just test-proxy  # run tests through localhost:7890 proxy (see tests/integration
 | [智谱 (Zhipu)](https://docs.bigmodel.cn/cn/guide/tools/web-search) | `ZHIPU_API_KEY` |
 | [博查 (Bocha)](https://open.bochaai.com/docs) | `BOCHA_API_KEY` |
 
-
-## License
-
-SySL-1.0 (Synthetic Source License). See [LICENSE](./LICENSE) or the [SySL website](https://sysl.celestia.world).
-
-## MCP Server Deployment
+## Deployment
 
 For production MCP deployments, use an **auto-restart wrapper** to keep the server alive across updates without interrupting the client session.
 
 ### Recommended launcher
 
+```bash
 #!/bin/bash
 while true; do
   /path/to/seia mcp
   sleep 0.2
 done
+```
 
 ### How it works
 
 1. The wrapper runs `seia mcp` in a `while true` loop.
 2. If the process exits, it restarts within 0.2 seconds.
 3. To update: `kill $(pgrep -f "seia mcp" | head -1)`
+
+## License
+
+SySL-1.0 (Synthetic Source License). See [LICENSE](./LICENSE) or the [SySL website](https://sysl.celestia.world).
