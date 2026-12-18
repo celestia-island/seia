@@ -18,7 +18,7 @@ set lists
 # Repo definitions override the shared template's (imported above).
 set allow-duplicate-recipes
 set allow-duplicate-variables
-import "./celestia-devtools.just"
+import? "./.just/celestia-devtools.just"
 
 default:
     @just --list
